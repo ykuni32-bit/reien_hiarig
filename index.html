@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【動物霊園特化】動画制作ヒアリングシート</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #f8f9fa;
+            --sheet-bg: #ffffff;
+            --primary-navy: #2c3e50;
+            --accent-sage: #7d8e7d; /* 誠実・静寂をイメージしたセージグリーン */
+            --accent-gold: #c5a059;
+            --text-main: #333333;
+            --text-sub: #666666;
+            --border-color: #e0e0e0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--sheet-bg);
+            padding: 60px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border-radius: 4px;
+        }
+
+        /* Header Area */
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--accent-sage);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .header-top {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--accent-sage);
+            letter-spacing: 0.2em;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-family: 'Noto Serif JP', serif;
+            font-size: 26px;
+            color: var(--primary-navy);
+            letter-spacing: 0.05em;
+        }
+
+        .concept-badge {
+            display: inline-block;
+            background: var(--accent-sage);
+            color: white;
+            padding: 4px 18px;
+            font-size: 13px;
+            border-radius: 2px;
+            margin-top: 15px;
+            font-weight: 500;
+        }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 17px;
+            font-weight: 700;
+            color: white;
+            background: var(--primary-navy);
+            padding: 10px 20px;
+            margin-bottom: 25px;
+            border-radius: 2px;
+        }
+
+        .section-title span.number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 22px;
+            margin-right: 15px;
+            color: var(--accent-gold);
+        }
+
+        /* Question Groups */
+        .question-item {
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            font-weight: 700;
+            font-size: 15px;
+            margin-bottom: 10px;
+            color: var(--primary-navy);
+        }
+
+        label small {
+            font-weight: 400;
+            color: var(--text-sub);
+            margin-left: 10px;
+        }
+
+        .input-area {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            font-size: 15px;
+            font-family: inherit;
+            background: #fafafa;
+            transition: all 0.3s;
+        }
+
+        .input-area:focus {
+            outline: none;
+            border-color: var(--accent-sage);
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(125, 142, 125, 0.1);
+        }
+
+        textarea.input-area {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        /* Checkbox groups */
+        .check-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .check-item input {
+            margin-right: 10px;
+            width: 18px;
+            height: 18px;
+        }
+
+        /* Belief Box */
+        .belief-box {
+            background: #fdfaf5;
+            border: 1px solid var(--accent-gold);
+            padding: 30px;
+            border-radius: 4px;
+            text-align: center;
+            position: relative;
+        }
+
+        .belief-box::before {
+            content: '"';
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-size: 40px;
+            color: var(--accent-gold);
+            opacity: 0.3;
+            font-family: serif;
+        }
+
+        .belief-box input {
+            border: none;
+            border-bottom: 1px solid var(--primary-navy);
+            background: transparent;
+            width: 80%;
+            text-align: center;
+            font-size: 18px;
+            font-family: 'Noto Serif JP', serif;
+            font-weight: 700;
+            padding: 8px;
+            margin: 10px 0;
+            color: var(--primary-navy);
+        }
+
+        /* Actions */
+        .actions {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            z-index: 100;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 4px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: all 0.2s;
+        }
+
+        .btn:hover { transform: translateY(-2px); }
+        .btn-print { background: var(--primary-navy); color: white; }
+
+        @media print {
+            .actions { display: none; }
+            body { padding: 0; background: white; }
+            .container { box-shadow: none; max-width: 100%; padding: 0; border: none; }
+            .input-area { background: white; border: 1px solid #eee; }
+            .section-title { background: #eee !important; color: #000 !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="actions">
+        <button class="btn btn-print" onclick="window.print()">
+            <i class="fa-solid fa-print"></i> PDF保存 / 印刷用
+        </button>
+    </div>
+
+    <div class="container">
+        <header>
+            <p class="header-top">VISUALIZING TRUST FOR PET CEMETERY</p>
+            <h1>【動物霊園特化】動画制作ヒアリングシート</h1>
+            <div class="concept-badge">「誠実さと静寂」信頼可視化戦略モデル</div>
+        </header>
+
+        <!-- Basic Info -->
+        <section>
+            <div class="section-title"><span class="number">00</span> 基本情報</div>
+            <div class="question-item">
+                <label>霊園名 / 運営法人名</label>
+                <input type="text" class="input-area" placeholder="例：〇〇ペットメモリアルパーク">
+            </div>
+            <div class="question-item">
+                <label>動画の主な配信プラットフォーム</label>
+                <div class="check-grid">
+                    <label class="check-item"><input type="checkbox"> 公式ホームページ（TOP）</label>
+                    <label class="check-item"><input type="checkbox"> Googleビジネスプロフィール</label>
+                    <label class="check-item"><input type="checkbox"> Instagram (リール/投稿)</label>
+                    <label class="check-item"><input type="checkbox"> YouTube (ロング/ショート)</label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 1: Short Decision Window -->
+        <section>
+            <div class="section-title"><span class="number">01</span> 切実な不安の解消（Safety First）</div>
+            <div class="question-item">
+                <label>Q1. ご家族が「突然の別れ」に直面した際、一番最初に抱く不安は何だと考えていますか？</label>
+                <textarea class="input-area" placeholder="例：どのような手順で進むのか、大切な家族を雑に扱われないか、料金の不透明さ等"></textarea>
+            </div>
+            <div class="question-item">
+                <label>Q2. 静止画のHPだけでは伝えきれていない、現場の「空気感」や「音」はありますか？</label>
+                <textarea class="input-area" placeholder="例：お経の響き、風の音、スタッフの丁寧な所作、静かな環境等"></textarea>
+            </div>
+            <div class="question-item">
+                <label>Q3. ご家族が最終的に「ここなら安心だ」と決断する決め手は何だと思いますか？</label>
+                <textarea class="input-area" placeholder="例：電話応対の柔らかさ、施設の見学時の対応、口コミ等"></textarea>
+            </div>
+        </section>
+
+        <!-- Phase 2: Core Belief -->
+        <section>
+            <div class="section-title"><span class="number">02</span> 送る側の想い（Philosophy）</div>
+            <div class="question-item">
+                <label>Q4. 貴霊園が、他の霊園と「ここだけは絶対に違う」と断言できるポイントは？</label>
+                <textarea class="input-area" placeholder="例：個別火葬へのこだわり、供養祭の頻度、スタッフ全員がペットロスカウンセラー等"></textarea>
+            </div>
+            <div class="question-item">
+                <label>Q5. 葬儀・供養を通じて、ご家族にどのような「心の変化」を感じてほしいですか？</label>
+                <textarea class="input-area" placeholder="例：後悔が感謝に変わる、前を向けるきっかけになる等"></textarea>
+            </div>
+            <div class="question-item">
+                <div class="belief-box">
+                    <p style="font-weight:700; margin-bottom:10px;">私たちの使命</p>
+                    私たちは、ただ見送る場所ではなく、<br>
+                    <input type="text" placeholder="ここに核となる信念を記入"><br>
+                    という場所であり続けることをお約束します。
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 3: Human Temperature -->
+        <section>
+            <div class="section-title"><span class="number">03</span> 人の温度感（Humanity）</div>
+            <div class="question-item">
+                <label>Q6. スタッフの方が、日々ご遺体を扱う上で「最も大切にしている所作」を教えてください。</label>
+                <textarea class="input-area" placeholder="例：話しかけながら火葬準備をする、ご家族と同じ歩幅で歩く等"></textarea>
+            </div>
+            <div class="question-item">
+                <label>Q7. 過去に、ご家族から言われて最も嬉しかった感謝の言葉は何ですか？</label>
+                <textarea class="input-area"></textarea>
+            </div>
+        </section>
+
+        <!-- Phase 4: Transparency -->
+        <section>
+            <div class="section-title"><span class="number">04</span> 透明性と信頼（Trust）</div>
+            <div class="question-item">
+                <label>Q8. 料金トラブルや「失敗」を防ぐために、徹底している説明やルールはありますか？</label>
+                <textarea class="input-area" placeholder="例：事前見積の徹底、追加料金なしの明文化、火葬前後の説明等"></textarea>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div class="question-item">
+                    <label>年間供養数（実績）</label>
+                    <input type="text" class="input-area" placeholder="〇〇件 / 年">
+                </div>
+                <div class="question-item">
+                    <label>活動年数</label>
+                    <input type="text" class="input-area" placeholder="創業〇年">
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 5: Last Action -->
+        <section>
+            <div class="section-title"><span class="number">05</span> 最後の一押し（Decision Support）</div>
+            <div class="question-item">
+                <label>Q9. 動画を観て「ここだ」と思ったご家族に、まず最初にしてほしいアクションは？</label>
+                <div class="check-grid">
+                    <label class="check-item"><input type="checkbox"> 24時間受付電話への連絡</label>
+                    <label class="check-item"><input type="checkbox"> LINEでの事前相談</label>
+                    <label class="check-item"><input type="checkbox"> 施設見学の予約</label>
+                    <label class="check-item"><input type="checkbox"> 資料・パンフレット請求</label>
+                </div>
+            </div>
+            <div class="question-item">
+                <label>Q10. 【業界への配慮】撮影・編集において「絶対に避けるべき表現」はありますか？</label>
+                <textarea class="input-area" placeholder="例：過度な感動演出、直接的な火葬シーンの描写、派手なテロップ等"></textarea>
+            </div>
+        </section>
+
+        <footer style="margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--border-color); text-align: center; font-size: 11px; color: var(--text-sub);">
+            <p>※動物霊園の動画は「広告」ではなく、ご家族の不安に寄り添う「灯火」としての役割を担います。</p>
+        </footer>
+    </div>
+</body>
+</html>
